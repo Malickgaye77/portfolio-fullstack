@@ -4,8 +4,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio développeur Full Stack">
-    <title>Portfolio | Développeur Full Stack</title>
+    <title>Malick Gaye | Développeur Full Stack – Recherche de stage</title>
+    <meta name="description"
+        content="Malick Gaye, étudiant en Licence 3 Génie Logiciel à Dakar. Développeur Full Stack (Java, Spring Boot, Angular, PHP) à la recherche d'un stage. Création de sites web pour clients.">
+    <meta name="theme-color" content="#0b0f19">
+
+    <!-- Aperçu du lien (WhatsApp, LinkedIn...) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Malick Gaye | Développeur Full Stack">
+    <meta property="og:description"
+        content="Étudiant en L3 Génie Logiciel à Dakar, à la recherche d'un stage. Découvrez mes projets.">
+    <meta property="og:url" content="https://malickgaye77.github.io/portfolio-fullstack/">
+    <meta property="og:image" content="https://malickgaye77.github.io/portfolio-fullstack/images/kenza-accueil.jpg">
 
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,14 +26,15 @@
 <body>
 
     <header class="header">
-        <nav class="navbar container">
-            <a href="#" class="logo">MG<span>.</span></a>
+        <nav class="navbar container" aria-label="Navigation principale">
+            <a href="#home" class="logo">MG<span>.</span></a>
 
             <ul class="nav-links">
                 <li><a href="#home">Accueil</a></li>
                 <li><a href="#about">À propos</a></li>
                 <li><a href="#skills">Compétences</a></li>
                 <li><a href="#projects">Projets</a></li>
+                <li><a href="#services">Services</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
@@ -32,14 +43,16 @@
     </header>
 
     <main>
+
+        <!-- ================= ACCUEIL ================= -->
         <section id="home" class="hero container">
             <div class="hero-content">
                 <span class="availability">
                     <span class="status-dot"></span>
-                    Disponible pour de nouvelles missions
+                    Disponible pour un stage en développement logiciel
                 </span>
 
-                <p class="intro">BONJOUR, JE SUIS</p>
+                <p class="intro">BONJOUR, JE SUIS MALICK GAYE</p>
 
                 <h1>
                     Développeur<br>
@@ -47,108 +60,105 @@
                 </h1>
 
                 <p class="hero-description">
-                    Je conçois et développe des applications web
-                    modernes, performantes et adaptées aux besoins
-                    de mes clients.
+                    Étudiant en Licence 3 Génie Logiciel à Dakar, je recherche
+                    un stage pour mettre mes compétences en pratique sur des
+                    projets concrets. Je réalise aussi des sites web pour
+                    des clients.
                 </p>
 
                 <div class="hero-buttons">
-                    <a href="#projects" class="btn-primary">
-                        Voir mes projets ↗
-                    </a>
-
-                    <a href="#contact" class="btn-secondary">
-                        Me contacter
-                    </a>
-                    <a href="documents/CV-Malick-Gaye.pdf" class="btn btn-secondary" download>
-                        Télécharger mon CV
-                    </a>
+                    <a href="#projects" class="btn-primary">Voir mes projets ↗</a>
+                    <a href="documents/CV-Malick-Gaye.pdf" class="btn-secondary" download>Télécharger mon CV</a>
+                    <a href="#contact" class="btn-secondary">Me contacter</a>
                 </div>
 
                 <div class="hero-tech">
                     Java <span>•</span> Spring Boot
-                    <span>•</span> Angular <span>•</span> Laravel
+                    <span>•</span> Angular <span>•</span> PHP / Laravel
+                    <span>•</span> HTML / CSS / JS
                 </div>
             </div>
 
             <div class="hero-visual">
                 <div class="code-card">
                     <div class="code-header">
-                        <div class="window-dots">
+                        <div class="window-dots" aria-hidden="true">
                             <span></span>
                             <span></span>
                             <span></span>
                         </div>
-                        <p>developer.java</p>
+                        <p>Developer.java</p>
                     </div>
 
-                    <div class="code-content">
+                    <div class="code-content" aria-hidden="true">
                         <p><span class="purple">public class</span> Developer {</p>
                         <p class="indent">
                             <span class="purple">String</span> name =
+                            <span class="green">"Malick Gaye"</span>;
+                        </p>
+                        <p class="indent">
+                            <span class="purple">String</span> role =
                             <span class="green">"Full Stack"</span>;
                         </p>
                         <p class="indent">
-                            <span class="purple">String</span> passion =
-                            <span class="green">"Coding"</span>;
-                        </p>
-                        <p class="indent">
-                            <span class="purple">boolean</span> available =
+                            <span class="purple">boolean</span> openToInternship =
                             <span class="orange">true</span>;
                         </p>
                         <p>}</p>
                     </div>
                     <div class="code-footer">
                         <span class="status-dot"></span>
-                        Building something great...
+                        Recherche de stage · Dakar, Sénégal
                     </div>
                 </div>
             </div>
         </section>
 
+
+        <!-- ================= À PROPOS ================= -->
         <section id="about" class="section container">
             <div class="section-heading">
                 <span class="section-label">DÉCOUVREZ MON PARCOURS</span>
                 <h2>À propos de <span>moi.</span></h2>
             </div>
-        
+
             <div class="about-content">
                 <div class="about-text">
                     <h3>Je suis Malick Gaye, développeur Full Stack junior.</h3>
-        
+
                     <p>
-                        Actuellement étudiant en Licence 3 Génie Logiciel
-                        à l'Institut Supérieur d'Informatique de Dakar,
-                        je suis passionné par la conception et le
-                        développement d'applications logicielles.
+                        Étudiant en Licence 3 Génie Logiciel à l'Institut
+                        Supérieur d'Informatique de Dakar, je suis passionné
+                        par la conception et le développement d'applications.
                     </p>
-        
+
                     <p>
-                        Je travaille avec différentes technologies
-                        backend et frontend pour concevoir des applications
-                        web fonctionnelles, structurées et adaptées
-                        aux besoins des utilisateurs.
+                        Je travaille avec des technologies backend et frontend
+                        pour construire des applications web fonctionnelles et
+                        bien structurées : Java / Spring Boot, Angular, PHP et
+                        bases de données relationnelles.
                     </p>
-        
+
                     <p>
-                        Mon objectif est de continuer à développer
-                        mes compétences en ingénierie logicielle
-                        à travers des projets concrets et des
-                        collaborations professionnelles.
+                        Je recherche un stage en développement logiciel
+                        (Front-End, Back-End, Full Stack ou mobile) pour
+                        progresser au sein d'une équipe. En parallèle, je
+                        développe des sites web pour des clients, comme
+                        Kenza Parfumerie, déjà en ligne.
                     </p>
                 </div>
-        
+
                 <div class="about-info">
                     <div class="info-card">
                         <span class="info-number">L3</span>
-                        <span>Génie Logiciel</span>
+                        <span>Génie Logiciel · ISI Dakar</span>
                     </div>
-        
+
                     <div class="info-card">
-                        <span class="info-number">Full Stack</span>
-                        <span>Développement web</span>
+                        <span class="info-number">4 projets</span>
+                        <span>Web et applications de gestion</span>
                     </div>
-        
+
                     <div class="info-card">
                         <span class="info-number">Dakar</span>
                         <span>Sénégal</span>
@@ -158,196 +168,223 @@
         </section>
 
 
+        <!-- ================= COMPÉTENCES ================= -->
         <section id="skills" class="section container">
             <div class="section-heading">
                 <span class="section-label">MON SAVOIR-FAIRE</span>
                 <h2>Mes <span>compétences.</span></h2>
                 <p>Les technologies et outils que j'utilise pour concevoir et développer des applications.</p>
             </div>
-        
+
             <div class="skills-grid">
-        
+
                 <div class="skill-card">
-                    <div class="skill-icon">⌨</div>
+                    <div class="skill-icon" aria-hidden="true">⌨</div>
                     <h3>Backend</h3>
                     <p>Java, Spring Boot, PHP, Laravel, Python</p>
                 </div>
-        
+
                 <div class="skill-card">
-                    <div class="skill-icon">◈</div>
+                    <div class="skill-icon" aria-hidden="true">◈</div>
                     <h3>Frontend</h3>
                     <p>HTML, CSS, JavaScript, TypeScript, Angular</p>
                 </div>
-        
+
                 <div class="skill-card">
-                    <div class="skill-icon">▤</div>
+                    <div class="skill-icon" aria-hidden="true">▤</div>
                     <h3>Bases de données</h3>
                     <p>MySQL, PostgreSQL, SQL, Hibernate, JPA</p>
                 </div>
-        
+
                 <div class="skill-card">
-                    <div class="skill-icon">⌘</div>
-                    <h3>Développement mobile</h3>
-                    <p>Flutter</p>
-                </div>
-        
-                <div class="skill-card">
-                    <div class="skill-icon">⇄</div>
+                    <div class="skill-icon" aria-hidden="true">⇄</div>
                     <h3>API et intégration</h3>
                     <p>API REST, intégration frontend et backend</p>
                 </div>
-        
+
                 <div class="skill-card">
-                    <div class="skill-icon">⚙</div>
+                    <div class="skill-icon" aria-hidden="true">⌘</div>
+                    <h3>Développement mobile</h3>
+                    <p>Flutter</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon" aria-hidden="true">⚙</div>
                     <h3>Outils</h3>
                     <p>Git, GitHub, IntelliJ IDEA, VS Code, Docker</p>
                 </div>
-        
+
             </div>
         </section>
-  
 
+
+        <!-- ================= PROJETS =================
+             Les images sont à placer dans le dossier "images/".
+             Il suffit de remplacer les fichiers portant ces noms. -->
         <section id="projects" class="section container">
             <div class="section-heading">
                 <span class="section-label">QUELQUES RÉALISATIONS</span>
                 <h2>Mes <span>projets.</span></h2>
                 <p>
-                    Découvrez une sélection de projets académiques et professionnels
-                    illustrant mes compétences en conception et développement
-                    d'applications web et logicielles.
+                    Un projet client en production et des projets académiques
+                    qui montrent ma façon de concevoir et de structurer
+                    des applications.
                 </p>
             </div>
-        
+
             <div class="projects-grid">
-        
-                <!-- 01 - KENZA PARFUMERIE -->
+
+                <!-- 01 - KENZA PARFUMERIE (projet client, en ligne) -->
                 <article class="project-card">
-                    <div class="project-visual project-three">
-                        <span>01 / SITE WEB VITRINE</span>
-                        <div class="project-symbol">KP</div>
+                    <div class="project-gallery">
+                        <img src="images/page_d'acceuil_kenza.jpg" alt="Page d'accueil du site Kenza Parfumerie"
+                            class="main-project-image">
+
+                        <div class="project-thumbnails">
+                            <img src="images/page_produit_kenza.jpg" alt="Catalogue de parfums de Kenza Parfumerie">
+                            <img src="images/page_produit_kenza.jpg" alt="Page produit de Kenza Parfumerie">
+                            <img src="images/page_contact_kenza.jpg" alt="Commande et contact sur Kenza Parfumerie">
+                        </div>
                     </div>
-        
+
                     <div class="project-details">
-                        <span class="project-category">DÉVELOPPEMENT WEB</span>
-        
-                        <h3>Site vitrine – Kenza Parfumerie</h3>
-        
+                        <span class="project-category">01 · PROJET CLIENT · SITE WEB</span>
+
+                        <h3>Kenza Parfumerie</h3>
+
                         <p>
-                            Conception et développement d'un site vitrine moderne
-                            et responsive pour Kenza Parfumerie. Réalisation d'une
-                            interface permettant de présenter les produits,
-                            valoriser la marque et faciliter la prise de contact
-                            et les commandes des clients.
+                            Site web réalisé pour une parfumerie et déployé en
+                            production sous son propre nom de domaine. Il présente
+                            le catalogue, valorise la marque et facilite la prise
+                            de contact et les commandes des clients. Interface
+                            responsive, développée sans framework.
                         </p>
-        
+
                         <div class="project-tags">
                             <span>HTML5</span>
                             <span>CSS3</span>
                             <span>JavaScript</span>
-                            <span>Responsive Design</span>
+                            <span>Responsive</span>
+                            <span>Déploiement</span>
                         </div>
-        
+
+                        <div class="project-status">
+                            <span class="status-dot"></span>
+                            En ligne · projet client
+                        </div>
+
                         <div class="project-links">
                             <a href="https://kenzaparfumerie.com/" target="_blank" rel="noopener noreferrer">
-                                Voir le site <i class="fas fa-external-link-alt"></i>
+                                Voir le site ↗
                             </a>
+                            <!-- Autres liens possibles (boutique, un produit...) :
+                            <a href="https://kenzaparfumerie.com/LIEN" target="_blank" rel="noopener noreferrer">Voir la boutique ↗</a>
+                            -->
                         </div>
                     </div>
                 </article>
-        
-        
-                <!-- 02 - GESTION FONCIERE -->
+
+
+                <!-- 02 - GESTION FONCIÈRE -->
                 <article class="project-card">
                     <div class="project-gallery">
-                        <img src="images/dashboard.jpg" alt="Tableau de bord de la plateforme foncière"
-                            class="main-project-image">
-        
+                        <!-- <img src="images/dashboard.jpg" alt="Tableau de bord de la plateforme foncière"
+                            class="main-project-image"> -->
+                            <img src="images/dashboard.jpg" alt="Tableau de bord de la plateforme foncière" class="main-project-image fit-contain">
+
                         <div class="project-thumbnails">
                             <img src="images/terrains.jpg" alt="Gestion des terrains">
                             <img src="images/proprietaires.jpg" alt="Gestion des propriétaires">
                             <img src="images/transactions.jpg" alt="Gestion des transactions">
                         </div>
                     </div>
-        
+
                     <div class="project-details">
-                        <span class="project-category">GESTION FONCIÈRE</span>
-        
+                        <span class="project-category">02 · GESTION FONCIÈRE</span>
+
                         <h3>Plateforme de gestion et de sécurisation des terrains</h3>
-        
+
                         <p>
-                            Conception et développement d'une plateforme dédiée
-                            à la gestion et à la sécurisation des terrains dans
-                            la commune de Louga. Le système intègre la gestion
-                            des utilisateurs, des parcelles, des propriétaires,
-                            des transactions foncières ainsi que la traçabilité
-                            et l'archivage numérique des documents.
+                            Plateforme dédiée à la gestion et à la sécurisation des
+                            terrains dans la commune de Louga : utilisateurs,
+                            parcelles, propriétaires, transactions foncières,
+                            traçabilité et archivage numérique des documents.
                         </p>
-        
+
                         <div class="project-tags">
                             <span>Java</span>
                             <span>Spring Boot</span>
                             <span>Angular</span>
                             <span>Docker</span>
                         </div>
-        
+
                         <div class="project-status">
                             <span class="status-dot"></span>
                             Projet en cours de développement
                         </div>
                     </div>
                 </article>
-        
-        
+
+
                 <!-- 03 - GESTION DE RESTAURANT -->
                 <article class="project-card">
-                    <div class="project-visual project-two">
-                        <span>03 / APPLICATION WEB</span>
-                        <div class="project-symbol">RESTO</div>
+                    <div class="project-gallery">
+                        <img src="images/acceuil_food.jpg"
+                            alt="Tableau de bord de l'application de gestion de restaurant" class="main-project-image">
+
+                        <div class="project-thumbnails">
+                            <img src="images/menu_food.jpg" alt="Gestion des plats">
+                            <img src="images/commande_food.jpg" alt="Gestion des commandes">
+                            <img src="images/gallery_food.jpg" alt="Gestion des clients">
+                        </div>
                     </div>
-        
+
                     <div class="project-details">
-                        <span class="project-category">GESTION DE RESTAURANT</span>
-        
+                        <span class="project-category">03 · GESTION DE RESTAURANT</span>
+
                         <h3>Application de gestion de restaurant</h3>
-        
+
                         <p>
-                            Conception et développement d'une application web
-                            permettant de gérer les activités d'un restaurant.
-                            Mise en place d'une base de données relationnelle
-                            et développement des fonctionnalités CRUD pour
-                            assurer la gestion des différentes informations.
+                            Application web permettant de gérer les activités d'un
+                            restaurant. Conception d'une base de données relationnelle
+                            et développement des fonctionnalités CRUD pour gérer
+                            les différentes informations.
                         </p>
-        
+
                         <div class="project-tags">
                             <span>PHP</span>
                             <span>MySQL</span>
                             <span>PDO</span>
                             <span>XAMPP</span>
                         </div>
+
+                        <div class="project-status project-status-muted">
+                            Projet académique
+                        </div>
+                        <!-- Code source : <a href="https://github.com/MalickGaye77/NOM-DU-DEPOT">Voir le code ↗</a> -->
                     </div>
                 </article>
-        
-        
-                <!-- 04 - GESTION DES EMPLOYES -->
+
+
+                <!-- 04 - GESTION DES EMPLOYÉS -->
                 <article class="project-card">
-                    <div class="project-visual project-one">
+                    <div class="project-visual">
                         <span>04 / APPLICATION WEB</span>
-                        <div class="project-symbol">EMP</div>
+                        <div class="project-symbol">Spring Boot</div>
                     </div>
-        
+
                     <div class="project-details">
-                        <span class="project-category">GESTION DU PERSONNEL</span>
-        
+                        <span class="project-category">04 · GESTION DU PERSONNEL</span>
+
                         <h3>Application de gestion des employés</h3>
-        
+
                         <p>
-                            Développement d'une application web de gestion
-                            des employés et des postes. Mise en place d'une
-                            architecture en couches permettant de séparer
-                            les responsabilités et d'assurer une meilleure
-                            organisation du code et de la gestion des données.
+                            Application web de gestion des employés et des postes,
+                            construite avec une architecture en couches pour séparer
+                            les responsabilités et mieux organiser le code et
+                            l'accès aux données.
                         </p>
-        
+
                         <div class="project-tags">
                             <span>Java</span>
                             <span>Spring Boot</span>
@@ -355,41 +392,113 @@
                             <span>Hibernate</span>
                             <span>MySQL</span>
                         </div>
+
+                        <div class="project-status project-status-muted">
+                            Projet académique
+                        </div>
                     </div>
                 </article>
-        
+
             </div>
         </section>
 
 
+        <!-- ================= SERVICES (clients) ================= -->
+        <section id="services" class="section container">
+            <div class="section-heading">
+                <span class="section-label">POUR LES CLIENTS</span>
+                <h2>Création de <span>sites web.</span></h2>
+                <p>
+                    Vous avez une boutique, une activité ou un projet à présenter
+                    en ligne ? Je conçois et je mets en ligne votre site.
+                </p>
+            </div>
 
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Site vitrine</h3>
+                    <p>Présentez votre activité, vos produits et vos coordonnées sur un site clair et professionnel.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Responsive et rapide</h3>
+                    <p>Un site qui s'affiche correctement sur téléphone, tablette et ordinateur.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Application sur mesure</h3>
+                    <p>Outil de gestion (clients, stocks, employés...) avec Java / Spring Boot, Angular ou PHP.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Mise en ligne</h3>
+                    <p>Nom de domaine, hébergement et déploiement, comme pour Kenza Parfumerie.</p>
+                </div>
+            </div>
+
+            <a href="mailto:gayemalick856@gmail.com?subject=Demande%20de%20site%20web"
+                class="btn-secondary services-cta">
+                Demander un devis ↗
+            </a>
+        </section>
+
+
+        <!-- ================= CONTACT ================= -->
         <section id="contact" class="section container">
             <div class="contact-content">
                 <span class="section-label">TRAVAILLONS ENSEMBLE</span>
-        
-                <h2>Un projet en tête ?<br>
+
+                <h2>Un stage ou un projet web ?<br>
                     <span>Discutons-en.</span>
                 </h2>
-        
+
                 <p>
-                    Je suis ouvert aux missions freelance,
-                    aux collaborations et aux opportunités
-                    professionnelles en développement logiciel.
+                    Je recherche un stage en génie logiciel (web, backend,
+                    frontend, full stack ou mobile) et je suis ouvert aux
+                    missions de création de sites pour clients.
                 </p>
-        
-                <a href="mailto:gayemalick866@gmail.com" class="btn-primary">
-                    M'envoyer un email ↗
-                </a>
-        
-                <a href="https://github.com/MalickGaye77" target="_blank" rel="noopener noreferrer" class="github-link">
-                    Voir mon GitHub ↗
-                </a>
+
+                <div class="contact-actions">
+                    <a href="mailto:gayemalick856@gmail.com" class="btn-primary">
+                        M'envoyer un email ↗
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/malick-gaye-59075a407/" target="_blank"
+                        rel="noopener noreferrer" class="btn-secondary">
+                        LinkedIn ↗
+                    </a>
+
+                    <a href="https://github.com/MalickGaye77" target="_blank" rel="noopener noreferrer"
+                        class="btn-secondary">
+                        GitHub ↗
+                    </a>
+                </div>
             </div>
         </section>
 
     </main>
 
+    <footer class="footer container">
+        <p>© 2026 Malick Gaye · Développeur Full Stack · Dakar, Sénégal</p>
+    </footer>
+
     <script src="script.js"></script>
+    <script>
+        // Clic sur une miniature : elle prend la place de l'image principale
+        document.querySelectorAll('.project-gallery').forEach(function (gallery) {
+            var main = gallery.querySelector('.main-project-image');
+            gallery.querySelectorAll('.project-thumbnails img').forEach(function (thumb) {
+                thumb.addEventListener('click', function () {
+                    var src = main.getAttribute('src');
+                    var alt = main.getAttribute('alt');
+                    main.setAttribute('src', thumb.getAttribute('src'));
+                    main.setAttribute('alt', thumb.getAttribute('alt'));
+                    thumb.setAttribute('src', src);
+                    thumb.setAttribute('alt', alt);
+                });
+            });
+        });
+    </script>
 </body>
 
 </html>
